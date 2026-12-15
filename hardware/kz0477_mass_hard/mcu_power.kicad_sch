@@ -1,0 +1,173 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "99980b84-1050-4735-ab4c-97b5f8fce368")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "BUZZER"
+		(shape output)
+		(at 58.42 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "00c34d64-f365-4653-9a82-173d800d96f0")
+	)
+	(hierarchical_label "BTN_HEATING"
+		(shape input)
+		(at 57.15 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "13ca6ab1-66ec-4b98-90f4-d2fd99f941b4")
+	)
+	(hierarchical_label "BTN_POWER"
+		(shape input)
+		(at 57.15 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1cee02cf-7434-4398-b26c-7bd5e19ad463")
+	)
+	(hierarchical_label "DIG_TIME_10"
+		(shape output)
+		(at 54.61 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "21b9b133-a026-4b1c-8481-748530316cda")
+	)
+	(hierarchical_label "DIG_LEDS"
+		(shape output)
+		(at 57.15 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3e9f73ea-91c7-4c8c-bc35-5dcabda064f9")
+	)
+	(hierarchical_label "DIG_MODE_1"
+		(shape output)
+		(at 57.15 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f49e9fd-849f-48ba-9918-89c2c7f3bab0")
+	)
+	(hierarchical_label "PWM_FEET"
+		(shape output)
+		(at 53.34 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "53594bcc-9c9c-48de-bc81-4c3db05c0a2a")
+	)
+	(hierarchical_label "HEAT_CTRL"
+		(shape output)
+		(at 53.34 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5d157460-2349-4f6c-badf-3b6314316eac")
+	)
+	(hierarchical_label "SR_CLK"
+		(shape output)
+		(at 54.61 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "82f19109-0a61-4f65-aca6-b0e3df972de0")
+	)
+	(hierarchical_label "SR_DATA"
+		(shape output)
+		(at 54.61 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c52782ab-51f0-4b6b-8e99-17b7adb56bd9")
+	)
+	(hierarchical_label "BTN_MANUAL"
+		(shape input)
+		(at 57.15 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc868272-0e69-4b16-9e17-fff3e4d0b9e9")
+	)
+	(hierarchical_label "DIG_MODE_10"
+		(shape output)
+		(at 55.88 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ccdbab99-0f16-4e56-bb28-5e1cb682dd13")
+	)
+	(hierarchical_label "PWM_CALVES"
+		(shape output)
+		(at 54.61 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d1471048-05ca-41e0-ad8f-bc8d762cffec")
+	)
+	(hierarchical_label "DIG_TIME_1"
+		(shape output)
+		(at 55.88 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eb469873-6b9e-486e-a21c-3b525018e3b4")
+	)
+	(hierarchical_label "BTN_AUTO"
+		(shape input)
+		(at 57.15 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f38f0e37-7c2b-48f8-b58a-307d95a81cec")
+	)
+)

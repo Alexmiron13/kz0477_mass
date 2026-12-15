@@ -1,0 +1,41 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c63b1e12-78e4-4d3c-948c-bda685f05e41")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "PWM_CALVES"
+		(shape input)
+		(at 50.8 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6d6cf266-df1c-44ce-85e9-65a21474cc0d")
+	)
+	(hierarchical_label "HEAT_CTRL"
+		(shape input)
+		(at 49.53 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a5727bfb-504c-44d2-bf8a-b9b0c42d7b70")
+	)
+	(hierarchical_label "PWM_FEET"
+		(shape input)
+		(at 52.07 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dffce08d-12c9-4fbc-9a0d-c0f9ec29426d")
+	)
+)

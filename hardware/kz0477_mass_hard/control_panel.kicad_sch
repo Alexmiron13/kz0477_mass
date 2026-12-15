@@ -1,0 +1,140 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "301238ce-e144-4940-8449-5922df620cc0")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "DIG_TIME_1"
+		(shape input)
+		(at 41.91 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "03f5efb5-021a-4b6d-bd44-584574bd726b")
+	)
+	(hierarchical_label "DIG_MODE_10"
+		(shape input)
+		(at 41.91 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "074d1ba3-5d24-4af9-8383-52b29f1f5a94")
+	)
+	(hierarchical_label "BTN_HEATING"
+		(shape output)
+		(at 43.18 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "081ba169-5456-43af-9c9b-d4f5c859302d")
+	)
+	(hierarchical_label "DIG_TIME_10"
+		(shape input)
+		(at 41.91 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "126896b9-a518-4c58-852c-e3c73aef5eb3")
+	)
+	(hierarchical_label "BUZZER"
+		(shape input)
+		(at 43.18 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1420130c-36e0-4e21-96b6-b49725cf3a95")
+	)
+	(hierarchical_label "DIG_LEDS"
+		(shape input)
+		(at 43.18 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5216fca4-0d84-4a3b-81ea-cd0ad18503bb")
+	)
+	(hierarchical_label "BTN_MANUAL"
+		(shape output)
+		(at 43.18 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5e119da5-9c7b-4e76-9e86-02cc471d269b")
+	)
+	(hierarchical_label "DIG_MODE_1"
+		(shape input)
+		(at 43.18 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "94d706de-d13d-45ec-a06b-8bcfb3322d7c")
+	)
+	(hierarchical_label "SR_DATA"
+		(shape input)
+		(at 40.64 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9fa88706-f141-4b16-8b80-8d75cb4a1c8b")
+	)
+	(hierarchical_label "SR_CLK"
+		(shape input)
+		(at 40.64 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "abbd5e34-ccbb-4d6d-8963-7bb58d58f24f")
+	)
+	(hierarchical_label "BTN_POWER"
+		(shape output)
+		(at 43.18 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c01e2cea-b66a-46fe-986a-5e7db57079b1")
+	)
+	(hierarchical_label "BTN_AUTO"
+		(shape output)
+		(at 44.45 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dd6be185-ed50-4de8-9c62-ac6fd6101307")
+	)
+)

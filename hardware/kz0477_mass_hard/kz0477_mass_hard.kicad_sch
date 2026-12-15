@@ -2,13 +2,198 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid eceb06ce-7507-4dc9-93a4-287cf261a29a)
-	(paper "A4")
+	(uuid "eceb06ce-7507-4dc9-93a4-287cf261a29a")
+	(paper "A3")
+	(title_block
+		(title "Massager")
+		(date "2026-12-15")
+		(company "Home")
+		(comment 2 "MIR")
+	)
 	(lib_symbols)
+	(sheet
+		(at 153.67 59.69)
+		(size 102.87 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4946f035-f420-42ee-8121-2b04861afada")
+		(property "Sheetname" "Power Stage"
+			(at 153.67 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_stage.kicad_sch"
+			(at 153.67 116.1546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kz0477_mass_hard"
+				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 44.45 59.69)
+		(size 76.2 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7e25947d-935a-42a3-86e0-7f8c94272e06")
+		(property "Sheetname" "MCU and Power"
+			(at 44.45 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu_power.kicad_sch"
+			(at 44.45 118.6946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BUZZER" output
+			(at 120.65 76.2 0)
+			(uuid "bc976638-dba7-439f-86d3-78187d8ede43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "kz0477_mass_hard"
+				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 40.64 142.24)
+		(size 96.52 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "aa452cae-bce7-4634-b705-7410617ee5c8")
+		(property "Sheetname" "Control Panel"
+			(at 40.64 141.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "control_panel.kicad_sch"
+			(at 40.64 196.1646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kz0477_mass_hard"
+				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a"
+					(page "4")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
 	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "gost_landscape.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WBhIL0nAFbqgTFQdTow6/sNILIV1TIw5zlbg/WJMHlF251w3xY6sje8JsLAtpQyyZRKOJd/
+				JcJMEVMDfABmAHsA3zvaOBlGbeVLNxPUDNfNDBsI4E9nhipIt3UM2aS22ma2aZwFz7ptXrptaIja
+				CkM5syCAMTs/m4xaypnbR6NUWwBplKreoYNtVCU3wzrb5qNAG6an+q7ccutAGbCImWEeqnqrd0pg
+				ISqalFoQBJ0haheAQmijjUdhdjYgKlQ06QKNkdm9f/8udxn53ZNynbdnGtUy98wOeZ1zBzUe5eUu
+				o3uQv//xjlyve4+scW9NO7u+pMP4D92fn3v78nl0Cfsfuzv+X3e1/MfrIsOPmh1d77V0/xX1yJNp
+				vJmGUZD2mC68OtXquCRJtWimKFWO6NuQ1N+Ped89ckfe6zHpRLHRmnXsVEomTijVRaP5MrnES6pU
+				ElONb8HNpke0+VDLEmZ886ukU6liuGsn3VBti+tWSWWpKLVUT+pF7W3SbHJ21IDREMSD1b5vwecN
+				aaCDAMZYK7XilFJbqqmWXggwGwCVP/djb/f6Le4I+WInmXo2bnzycnE/Xsz7bx2ETuCxfHG/H6F7
+				p0N0d5ppDdTKd5B5722Q4ZVMkHnOEzK70lJHLtJJRHbIxbFLIBGefHS/x4vOHpv7cZvqorh4fDuW
+				alJXKopL3YmTSfV418SJdGJJCYFtqEFNqWakIAVJIcMacZHAGILVnR2iUAzCIBjDgBwIYhwBpASM
+				EEIIIYQQRAwSmSDbATj8SKIQc8mW5u4nwEHLQluA2TYG2HEiRhJMHKCwLs0MyCuDRG4HESm+BCqm
+				eQw5BgWYkRyqxljCIhLJ6ItVAseJFnRVcI+feiQqzeyiq9w+rf+okEv1HHkxxUBkQ0M/aei9ZGgk
+				ZEoRV/t2ow++G9jSIbTHfwwHz1wxEwQF2CHb0p5ehMmHtmLx3UXakhqjkcevwY4o85u8bohI2F8Y
+				xT8LdpxEsSwPBsRl+Yy9lgxLogvKCiYxgYQTpggKWgGfjxVvCnmPR1adK/PA7V3EznpeDApI0eBv
+				4C2fjkAlEMM2EgNZcZt5FEZiCpRadW+fNfYhsSFMS46q9hUu6dMKtNbBExeKkfhIcPWIPPiJ1qXf
+				HPRxwxKns59R2RaZz9YIw0f6KJxWs2UipfvLrA9QBgHpi7qMSf5KcYNd6s9WFJaWfLJXCVLAFy17
+				LMZ2toN0+jPsP09WLZHhHmns4lpjDrOaUQWqWGrVSxnEZgbg5OCs1k8fT+yY/FX6AqUA17CAJAul
+				cNu0I5TQmpDXSSKkITDTk4GuCewpbJXBgXIHLcEXru9goIyl5DUN9AhbO/gkKXgFDs1unxB/QtbJ
+				CUle/nN3Jt5XcfS3wEn6eP4j6/p75FRjhx3LPaWsotQXuzppOYCa21xl0dJy4voEUWuV6nPV/WL9
+				kCRQI/RTYncfUk62kaGAWVP3S5ik8d0g2sNc0YRv9Awcmq+oXPJ12zU/we8mQ9XHKAbYtWQgNbSJ
+				U4ooUWX0h6B8aEFfANve2JRg1giDgjeM4n6JBckvQPcNfJeVdhcxNzP3X9do9g6jJGmTeJ4YDure
+				N96C/RGHas7eCS29IZJuB0q3Vg9leRdYoygSxvnRp8JUXk1VFCge63G5bBYSCZfRpyNTu4mujZPA
+				cs3tqG7yQlkBpfOMBM5TvFBBoyUNeaPmJlcB|
+			)
+			(checksum "4D181E6B1F2AE8FDFD245D2D02E3988C")
+		)
+	)
 )
