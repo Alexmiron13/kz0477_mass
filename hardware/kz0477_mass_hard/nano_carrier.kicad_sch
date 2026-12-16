@@ -4090,7 +4090,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a7038de-e284-4a35-b30c-f4de883e6189")
-		(property "Reference" "C3"
+		(property "Reference" "C4"
 			(at 172.72 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4154,7 +4154,7 @@
 		(instances
 			(project "kz0477_mass_hard"
 				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a/4db1a3e9-55ff-4500-a3bc-0c0d88c15f80"
-					(reference "C3")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -4172,7 +4172,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21d08643-0118-49f7-b306-381bc66e263a")
-		(property "Reference" "C4"
+		(property "Reference" "C5"
 			(at 162.56 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4236,7 +4236,7 @@
 		(instances
 			(project "kz0477_mass_hard"
 				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a/4db1a3e9-55ff-4500-a3bc-0c0d88c15f80"
-					(reference "C4")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -5006,7 +5006,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7913c8a6-388e-44b0-aca7-d4761de8795b")
-		(property "Reference" "C2"
+		(property "Reference" "C6"
 			(at 134.62 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5070,7 +5070,7 @@
 		(instances
 			(project "kz0477_mass_hard"
 				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a/4db1a3e9-55ff-4500-a3bc-0c0d88c15f80"
-					(reference "C2")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -5088,7 +5088,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90641ef1-576f-438d-8924-df8b5d5a81ab")
-		(property "Reference" "C1"
+		(property "Reference" "C3"
 			(at 184.15 133.7309 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5152,7 +5152,7 @@
 		(instances
 			(project "kz0477_mass_hard"
 				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a/4db1a3e9-55ff-4500-a3bc-0c0d88c15f80"
-					(reference "C1")
+					(reference "C3")
 					(unit 1)
 				)
 			)
