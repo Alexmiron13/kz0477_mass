@@ -465,7 +465,7 @@
 				(justify left top)
 			)
 		)
-		(pin "DIG_LEDS" input
+		(pin "DIG_LEDS" output
 			(at 248.92 120.65 0)
 			(uuid "b318b824-0055-48a0-9836-de0ad01904e7")
 			(effects
@@ -475,7 +475,7 @@
 				(justify right)
 			)
 		)
-		(pin "DIG_MODE_10" output
+		(pin "DIG_MODE_10" input
 			(at 248.92 125.73 0)
 			(uuid "c078b885-b593-4233-b0c1-de70ad1aa801")
 			(effects
@@ -485,7 +485,7 @@
 				(justify right)
 			)
 		)
-		(pin "SENS_CALVES" output
+		(pin "SENS_CALVES" input
 			(at 215.9 129.54 180)
 			(uuid "1aa2ea5a-7124-4199-b696-9b3cc6423317")
 			(effects
@@ -495,7 +495,7 @@
 				(justify left)
 			)
 		)
-		(pin "BUZZER_A" output
+		(pin "BUZZER_A" input
 			(at 248.92 143.51 0)
 			(uuid "df0e038c-4e3f-4dc0-8bf0-687dbf121d66")
 			(effects
@@ -505,7 +505,7 @@
 				(justify right)
 			)
 		)
-		(pin "BTN_POWER" output
+		(pin "BTN_POWER" input
 			(at 248.92 110.49 0)
 			(uuid "9b1a5041-c3aa-4c70-aef2-9e00dd3d2a0c")
 			(effects
@@ -515,7 +515,7 @@
 				(justify right)
 			)
 		)
-		(pin "SR_CLK" output
+		(pin "SR_CLK" input
 			(at 248.92 137.16 0)
 			(uuid "271ce55d-fcc6-4b92-9787-9a2f06046785")
 			(effects
@@ -525,7 +525,7 @@
 				(justify right)
 			)
 		)
-		(pin "BUZZER_B" input
+		(pin "BUZZER_B" output
 			(at 248.92 140.97 0)
 			(uuid "dc3dde77-53c1-4947-b232-c976cc7f1b2e")
 			(effects
@@ -535,7 +535,7 @@
 				(justify right)
 			)
 		)
-		(pin "SENS_FEET" output
+		(pin "SENS_FEET" input
 			(at 215.9 133.35 180)
 			(uuid "6186438b-1f36-47aa-ade6-3c50060f9eb5")
 			(effects
@@ -545,7 +545,7 @@
 				(justify left)
 			)
 		)
-		(pin "BTN_AUTO" output
+		(pin "BTN_AUTO" input
 			(at 248.92 113.03 0)
 			(uuid "66341b7e-5e94-4427-9552-8db472c5b7ab")
 			(effects
@@ -555,7 +555,7 @@
 				(justify right)
 			)
 		)
-		(pin "DIG_MODE_1" output
+		(pin "DIG_MODE_1" input
 			(at 248.92 123.19 0)
 			(uuid "9e1f371e-c762-4238-86e5-2c88aa63b9c8")
 			(effects
@@ -565,7 +565,7 @@
 				(justify right)
 			)
 		)
-		(pin "HEAT_CTRL" input
+		(pin "HEAT_CTRL" output
 			(at 215.9 111.76 180)
 			(uuid "d5d4b7aa-2c39-4a00-9aea-4decd54f6469")
 			(effects
@@ -575,7 +575,7 @@
 				(justify left)
 			)
 		)
-		(pin "SR_DATA" output
+		(pin "SR_DATA" input
 			(at 248.92 134.62 0)
 			(uuid "9911cfb1-8074-4749-88fe-a3c2bdbdf645")
 			(effects
@@ -585,7 +585,7 @@
 				(justify right)
 			)
 		)
-		(pin "DIG_TIME_1" output
+		(pin "DIG_TIME_1" input
 			(at 248.92 128.27 0)
 			(uuid "874bb127-ed1e-4718-af96-b28729fabda9")
 			(effects
@@ -595,7 +595,7 @@
 				(justify right)
 			)
 		)
-		(pin "DIG_TIME_10" output
+		(pin "DIG_TIME_10" input
 			(at 248.92 130.81 0)
 			(uuid "4397d1f4-34a4-4ff8-9c27-6ec26b09b588")
 			(effects
@@ -605,7 +605,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWM_FEET" input
+		(pin "PWM_FEET" output
 			(at 215.9 142.24 180)
 			(uuid "15277307-e1ac-4705-9813-3fdd8fe79ed5")
 			(effects
@@ -615,7 +615,7 @@
 				(justify left)
 			)
 		)
-		(pin "PWM_CALVES" input
+		(pin "PWM_CALVES" output
 			(at 215.9 138.43 180)
 			(uuid "71964528-75c6-4229-a9fb-3e697d542a25")
 			(effects
@@ -625,7 +625,7 @@
 				(justify left)
 			)
 		)
-		(pin "BTN_HEATING" output
+		(pin "BTN_HEATING" input
 			(at 248.92 118.11 0)
 			(uuid "de2703c3-a831-4d13-8d0e-306cf3d6f5d8")
 			(effects
@@ -635,7 +635,7 @@
 				(justify right)
 			)
 		)
-		(pin "BTN_MANUAL" output
+		(pin "BTN_MANUAL" input
 			(at 248.92 115.57 0)
 			(uuid "78bb75db-2092-457a-8613-9f7fa9d07933")
 			(effects
