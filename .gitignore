@@ -10,3 +10,4 @@
 ~*.lck
 *.kicad_prl
 fp-info-cache
+.history/

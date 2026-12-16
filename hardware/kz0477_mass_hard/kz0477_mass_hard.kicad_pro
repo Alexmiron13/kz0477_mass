@@ -430,7 +430,7 @@
         "uuid": "eceb06ce-7507-4dc9-93a4-287cf261a29a"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG1-2,#PWR1-10,A1,C1-4,J1-2,U1",
     "variants": []
   },
   "sheets": [
@@ -439,15 +439,23 @@
       "kz0477_mass_hard"
     ],
     [
-      "7e25947d-935a-42a3-86e0-7f8c94272e06",
-      "MCU and Power"
+      "a3042141-07e6-4c2b-94f1-d28efc6b9281",
+      "PSU Hot 230V"
     ],
     [
-      "4946f035-f420-42ee-8121-2b04861afada",
-      "Power Stage"
+      "ca73490e-7f6b-4d7d-82a1-4f0a71ddb3f1",
+      "Heaters A and B"
     ],
     [
-      "aa452cae-bce7-4634-b705-7410617ee5c8",
+      "56ed43ee-ca28-4d95-a287-29a614fd1cd4",
+      "Power Cold"
+    ],
+    [
+      "4db1a3e9-55ff-4500-a3bc-0c0d88c15f80",
+      "Nano Carrier"
+    ],
+    [
+      "0cee73c1-d4c1-4e33-aaec-4eccb50f7b1a",
       "Control Panel"
     ]
   ],

@@ -1,0 +1,107 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b52b7d4d-84df-45c4-b465-946dafc7da39")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "SENS_FEET"
+		(shape output)
+		(at 39.37 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "23a565eb-0e76-4d0e-aec4-c435c05b3054")
+	)
+	(hierarchical_label "PWM_CALVES"
+		(shape input)
+		(at 40.64 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3518dbc3-3c36-4992-b8cd-51665a324c14")
+	)
+	(hierarchical_label "SENS_CALVES"
+		(shape output)
+		(at 39.37 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7ffbaacb-fe71-4f33-9e52-29c798adef74")
+	)
+	(hierarchical_label "SEC_AC_2"
+		(shape input)
+		(at 33.02 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad2c2546-ec3b-433b-9a86-daee4900b8d4")
+	)
+	(hierarchical_label "OPTO_LED_K"
+		(shape passive)
+		(at 41.91 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "afdea4cb-de22-4aca-8d91-e78200785c38")
+	)
+	(hierarchical_label "OPTO_LED_A"
+		(shape passive)
+		(at 40.64 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2121c8c-1fc3-492c-8cba-8df7ae3a434b")
+	)
+	(hierarchical_label "HEAT_CTRL"
+		(shape input)
+		(at 40.64 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d4490dff-89dd-42bb-9286-7d8fbac90223")
+	)
+	(hierarchical_label "SEC_AC_1"
+		(shape input)
+		(at 34.29 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e80121a0-d24d-44fa-9d20-8137055c429d")
+	)
+	(hierarchical_label "PWM_FEET"
+		(shape input)
+		(at 40.64 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff203751-506f-42d5-9596-476830f60bcc")
+	)
+)

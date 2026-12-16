@@ -11,9 +11,249 @@
 		(comment 2 "MIR")
 	)
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 125.73 114.3) (xy 134.62 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ae865e5-a0ca-478d-a1ea-ff8110690721")
+	)
+	(wire
+		(pts
+			(xy 248.92 120.65) (xy 266.7 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2292b663-40f0-462c-ad73-62e765159a9f")
+	)
+	(wire
+		(pts
+			(xy 196.85 133.35) (xy 215.9 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a340dda-1a58-4dc8-843b-12c559b8ebff")
+	)
+	(wire
+		(pts
+			(xy 248.92 113.03) (xy 266.7 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "332a6495-4e95-4fb1-9d62-a6ef7915e714")
+	)
+	(wire
+		(pts
+			(xy 196.85 111.76) (xy 215.9 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3710b666-2048-4809-b86c-9803af13dada")
+	)
+	(wire
+		(pts
+			(xy 248.92 134.62) (xy 266.7 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39f6c918-b098-402c-9c42-ae82b86f8c11")
+	)
+	(wire
+		(pts
+			(xy 125.73 138.43) (xy 165.1 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c2818b7-33ce-414b-a2d5-0d1934b796f4")
+	)
+	(wire
+		(pts
+			(xy 248.92 118.11) (xy 266.7 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cd3b551-1533-4337-8edc-53a3b3724e3d")
+	)
+	(wire
+		(pts
+			(xy 125.73 110.49) (xy 134.62 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d8b3b9c-0622-491b-bb2c-a1ed12eec331")
+	)
+	(wire
+		(pts
+			(xy 248.92 123.19) (xy 266.7 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f4375f7-5896-44b2-9725-2bd2cc3e28b1")
+	)
+	(wire
+		(pts
+			(xy 248.92 128.27) (xy 266.7 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e8ed9ab-de19-4915-ace8-0e2494ff23de")
+	)
+	(wire
+		(pts
+			(xy 248.92 140.97) (xy 266.7 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60f9e3fc-c50f-436d-993f-2786ce1c9c51")
+	)
+	(wire
+		(pts
+			(xy 196.85 129.54) (xy 215.9 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fd886d9-34ee-4c79-8006-b1967474e2d6")
+	)
+	(wire
+		(pts
+			(xy 248.92 130.81) (xy 266.7 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ec3cd4d-f063-4905-ab26-0e544d792bae")
+	)
+	(wire
+		(pts
+			(xy 248.92 115.57) (xy 266.7 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99daed49-f6a0-48d0-af4a-703f844d4f00")
+	)
+	(wire
+		(pts
+			(xy 248.92 110.49) (xy 266.7 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a039144a-16b7-4632-8bb3-ed4aa73b0b9c")
+	)
+	(wire
+		(pts
+			(xy 125.73 142.24) (xy 165.1 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2dae42c-7769-4818-bdb9-083cd7ce06c2")
+	)
+	(wire
+		(pts
+			(xy 196.85 142.24) (xy 215.9 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9a79cbe-e4b5-48fb-8b78-6ca45273283f")
+	)
+	(wire
+		(pts
+			(xy 248.92 125.73) (xy 266.7 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7f69a37-4406-4931-a01b-db139ba3edf4")
+	)
+	(wire
+		(pts
+			(xy 248.92 137.16) (xy 266.7 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d26a8aca-825c-402f-93af-de25afdd0b11")
+	)
+	(wire
+		(pts
+			(xy 196.85 138.43) (xy 215.9 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3b796ed-612c-4522-af0b-8dd5b9648ec9")
+	)
+	(wire
+		(pts
+			(xy 125.73 127) (xy 165.1 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dba1d1e3-21e8-4c4e-94a8-34246c9b2b4c")
+	)
+	(wire
+		(pts
+			(xy 125.73 130.81) (xy 165.1 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1df044e-7a87-45ba-9f82-708b8ac3411c")
+	)
+	(wire
+		(pts
+			(xy 248.92 143.51) (xy 266.7 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6152492-dbf1-4cac-a749-6e66ea92d0b0")
+	)
 	(sheet
-		(at 153.67 59.69)
-		(size 102.87 55.88)
+		(at 266.7 107.95)
+		(size 30.48 39.37)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -26,9 +266,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "4946f035-f420-42ee-8121-2b04861afada")
-		(property "Sheetname" "Power Stage"
-			(at 153.67 58.9784 0)
+		(uuid "0cee73c1-d4c1-4e33-aaec-4eccb50f7b1a")
+		(property "Sheetname" "Control Panel"
+			(at 266.7 107.2384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38,8 +278,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power_stage.kicad_sch"
-			(at 153.67 116.1546 0)
+		(property "Sheetfile" "control_panel.kicad_sch"
+			(at 266.7 147.9046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47,19 +287,149 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BUZZER_A" input
+			(at 266.7 143.51 180)
+			(uuid "06756c89-27c2-49dd-a61a-731312b1d489")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIG_MODE_10" input
+			(at 266.7 125.73 180)
+			(uuid "bce6b56c-673b-4ebf-8066-a011204d423e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SR_CLK" input
+			(at 266.7 137.16 180)
+			(uuid "5ddcc936-c6eb-481a-b4b4-cb21e888c735")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_AUTO" output
+			(at 266.7 113.03 180)
+			(uuid "320ecbf1-86b3-4492-8f1b-de4a9a05a1fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUZZER_B" input
+			(at 266.7 140.97 180)
+			(uuid "845bb25d-29b8-41f0-a27b-1c578cfe9afb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIG_TIME_1" input
+			(at 266.7 128.27 180)
+			(uuid "04a85efb-c8aa-4f2f-a98b-c1590849e4f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIG_TIME_10" input
+			(at 266.7 130.81 180)
+			(uuid "8bee8850-9b36-4240-8e59-585d7341ca91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIG_MODE_1" input
+			(at 266.7 123.19 180)
+			(uuid "4bad8d5e-10c0-44af-80a3-0493ea81df22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_MANUAL" output
+			(at 266.7 115.57 180)
+			(uuid "be9a3e8d-4f3d-4883-ab88-61edf59718a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIG_LEDS" input
+			(at 266.7 120.65 180)
+			(uuid "8d8a48d8-0987-473f-bab2-86d6958df47b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SR_DATA" input
+			(at 266.7 134.62 180)
+			(uuid "8379b87d-b077-4942-bcec-16499722b100")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_POWER" output
+			(at 266.7 110.49 180)
+			(uuid "4fb88d04-6345-4fe7-90bd-1a542ebf9cca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_HEATING" output
+			(at 266.7 118.11 180)
+			(uuid "74bf6ec0-ebe9-456e-ad93-daa8eb5b10dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
 			(project "kz0477_mass_hard"
 				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a"
-					(page "3")
+					(page "6")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 44.45 59.69)
-		(size 76.2 58.42)
+		(at 215.9 107.95)
+		(size 33.02 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -72,9 +442,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "7e25947d-935a-42a3-86e0-7f8c94272e06")
-		(property "Sheetname" "MCU and Power"
-			(at 44.45 58.9784 0)
+		(uuid "4db1a3e9-55ff-4500-a3bc-0c0d88c15f80")
+		(property "Sheetname" "Nano Carrier"
+			(at 215.9 107.2384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -84,8 +454,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "mcu_power.kicad_sch"
-			(at 44.45 118.6946 0)
+		(property "Sheetfile" "nano_carrier.kicad_sch"
+			(at 215.9 146.6346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -95,9 +465,421 @@
 				(justify left top)
 			)
 		)
-		(pin "BUZZER" output
-			(at 120.65 76.2 0)
-			(uuid "bc976638-dba7-439f-86d3-78187d8ede43")
+		(pin "DIG_LEDS" output
+			(at 248.92 120.65 0)
+			(uuid "b318b824-0055-48a0-9836-de0ad01904e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIG_MODE_10" output
+			(at 248.92 125.73 0)
+			(uuid "c078b885-b593-4233-b0c1-de70ad1aa801")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SENS_CALVES" input
+			(at 215.9 129.54 180)
+			(uuid "1aa2ea5a-7124-4199-b696-9b3cc6423317")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUZZER_A" output
+			(at 248.92 143.51 0)
+			(uuid "df0e038c-4e3f-4dc0-8bf0-687dbf121d66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_POWER" input
+			(at 248.92 110.49 0)
+			(uuid "9b1a5041-c3aa-4c70-aef2-9e00dd3d2a0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SR_CLK" output
+			(at 248.92 137.16 0)
+			(uuid "271ce55d-fcc6-4b92-9787-9a2f06046785")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUZZER_B" output
+			(at 248.92 140.97 0)
+			(uuid "dc3dde77-53c1-4947-b232-c976cc7f1b2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SENS_FEET" input
+			(at 215.9 133.35 180)
+			(uuid "6186438b-1f36-47aa-ade6-3c50060f9eb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_AUTO" input
+			(at 248.92 113.03 0)
+			(uuid "66341b7e-5e94-4427-9552-8db472c5b7ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIG_MODE_1" output
+			(at 248.92 123.19 0)
+			(uuid "9e1f371e-c762-4238-86e5-2c88aa63b9c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEAT_CTRL" output
+			(at 215.9 111.76 180)
+			(uuid "d5d4b7aa-2c39-4a00-9aea-4decd54f6469")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SR_DATA" output
+			(at 248.92 134.62 0)
+			(uuid "9911cfb1-8074-4749-88fe-a3c2bdbdf645")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIG_TIME_1" output
+			(at 248.92 128.27 0)
+			(uuid "874bb127-ed1e-4718-af96-b28729fabda9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIG_TIME_10" output
+			(at 248.92 130.81 0)
+			(uuid "4397d1f4-34a4-4ff8-9c27-6ec26b09b588")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_FEET" output
+			(at 215.9 142.24 180)
+			(uuid "15277307-e1ac-4705-9813-3fdd8fe79ed5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_CALVES" output
+			(at 215.9 138.43 180)
+			(uuid "71964528-75c6-4229-a9fb-3e697d542a25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_HEATING" input
+			(at 248.92 118.11 0)
+			(uuid "de2703c3-a831-4d13-8d0e-306cf3d6f5d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_MANUAL" input
+			(at 248.92 115.57 0)
+			(uuid "78bb75db-2092-457a-8613-9f7fa9d07933")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "kz0477_mass_hard"
+				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 107.95)
+		(size 31.75 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "56ed43ee-ca28-4d95-a287-29a614fd1cd4")
+		(property "Sheetname" "Power Cold"
+			(at 165.1 107.2384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_cold.kicad_sch"
+			(at 165.1 146.6346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HEAT_CTRL" input
+			(at 196.85 111.76 0)
+			(uuid "1d64bea9-91e8-43da-8448-0517ac77a414")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OPTO_LED_A" passive
+			(at 165.1 127 180)
+			(uuid "7f9c2dc7-38c5-4c14-bbf9-f6addd576aef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OPTO_LED_K" passive
+			(at 165.1 130.81 180)
+			(uuid "0e4ec35f-9cd0-4d71-88e1-0a99fa873523")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_CALVES" input
+			(at 196.85 138.43 0)
+			(uuid "8106d1d8-2494-4ade-b40d-ee81269596e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_FEET" input
+			(at 196.85 142.24 0)
+			(uuid "a8227d08-dbe3-4a6d-9ece-9a995af2d515")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SENS_CALVES" output
+			(at 196.85 129.54 0)
+			(uuid "8ff5077e-bb9e-4b1e-b542-2c557821f978")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SENS_FEET" output
+			(at 196.85 133.35 0)
+			(uuid "bdb77fb4-c95e-4fe9-a399-4e9c1a21fe92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SEC_AC_1" input
+			(at 165.1 138.43 180)
+			(uuid "e90cfc43-b116-4bca-bb5e-0bfcdb673499")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SEC_AC_2" input
+			(at 165.1 142.24 180)
+			(uuid "ffe35a7d-6f48-492e-be50-30d3da0eff4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "kz0477_mass_hard"
+				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 107.95)
+		(size 24.13 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a3042141-07e6-4c2b-94f1-d28efc6b9281")
+		(property "Sheetname" "PSU Hot 230V"
+			(at 101.6 107.2384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "psu_hot.kicad_sch"
+			(at 101.6 146.6346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HEATER_AC_1" passive
+			(at 125.73 110.49 0)
+			(uuid "15b248b5-3a60-4928-88dd-d77757b9fe66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEATER_AC_2" passive
+			(at 125.73 114.3 0)
+			(uuid "e9f0ccac-885e-4056-846c-d64d1f590d95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OPTO_LED_A" passive
+			(at 125.73 127 0)
+			(uuid "95b2ddbd-9c6e-45e5-9b7c-d17ff5f5fd4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OPTO_LED_K" passive
+			(at 125.73 130.81 0)
+			(uuid "becfbc59-6f44-41e0-97a6-3eced3b36ed0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SEC_AC_1" output
+			(at 125.73 138.43 0)
+			(uuid "ad52d6e5-6cca-4f0c-b634-ad65a6ac27c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SEC_AC_2" output
+			(at 125.73 142.24 0)
+			(uuid "e95ac4a6-1916-43db-a36d-3ed22eeb92d5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -114,8 +896,8 @@
 		)
 	)
 	(sheet
-		(at 40.64 142.24)
-		(size 96.52 53.34)
+		(at 134.62 107.95)
+		(size 25.4 8.89)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -128,9 +910,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "aa452cae-bce7-4634-b705-7410617ee5c8")
-		(property "Sheetname" "Control Panel"
-			(at 40.64 141.5284 0)
+		(uuid "ca73490e-7f6b-4d7d-82a1-4f0a71ddb3f1")
+		(property "Sheetname" "Heaters A and B"
+			(at 134.62 107.2384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -140,8 +922,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "control_panel.kicad_sch"
-			(at 40.64 196.1646 0)
+		(property "Sheetfile" "heaters_ab.kicad_sch"
+			(at 134.62 117.4246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -151,10 +933,30 @@
 				(justify left top)
 			)
 		)
+		(pin "HEATER_AC_1" passive
+			(at 134.62 110.49 180)
+			(uuid "5dfa6434-b140-4b26-b513-446b83ee966e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEATER_AC_2" passive
+			(at 134.62 114.3 180)
+			(uuid "e8075d3d-25a4-47d4-a050-6b40c3655f94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "kz0477_mass_hard"
 				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a"
-					(page "4")
+					(page "3")
 				)
 			)
 		)
