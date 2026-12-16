@@ -465,7 +465,7 @@
 				(justify left top)
 			)
 		)
-		(pin "DIG_LEDS" output
+		(pin "DIG_LEDS" input
 			(at 248.92 120.65 0)
 			(uuid "b318b824-0055-48a0-9836-de0ad01904e7")
 			(effects
@@ -485,7 +485,7 @@
 				(justify right)
 			)
 		)
-		(pin "SENS_CALVES" input
+		(pin "SENS_CALVES" output
 			(at 215.9 129.54 180)
 			(uuid "1aa2ea5a-7124-4199-b696-9b3cc6423317")
 			(effects
@@ -505,7 +505,7 @@
 				(justify right)
 			)
 		)
-		(pin "BTN_POWER" input
+		(pin "BTN_POWER" output
 			(at 248.92 110.49 0)
 			(uuid "9b1a5041-c3aa-4c70-aef2-9e00dd3d2a0c")
 			(effects
@@ -525,7 +525,7 @@
 				(justify right)
 			)
 		)
-		(pin "BUZZER_B" output
+		(pin "BUZZER_B" input
 			(at 248.92 140.97 0)
 			(uuid "dc3dde77-53c1-4947-b232-c976cc7f1b2e")
 			(effects
@@ -535,7 +535,7 @@
 				(justify right)
 			)
 		)
-		(pin "SENS_FEET" input
+		(pin "SENS_FEET" output
 			(at 215.9 133.35 180)
 			(uuid "6186438b-1f36-47aa-ade6-3c50060f9eb5")
 			(effects
@@ -545,7 +545,7 @@
 				(justify left)
 			)
 		)
-		(pin "BTN_AUTO" input
+		(pin "BTN_AUTO" output
 			(at 248.92 113.03 0)
 			(uuid "66341b7e-5e94-4427-9552-8db472c5b7ab")
 			(effects
@@ -565,7 +565,7 @@
 				(justify right)
 			)
 		)
-		(pin "HEAT_CTRL" output
+		(pin "HEAT_CTRL" input
 			(at 215.9 111.76 180)
 			(uuid "d5d4b7aa-2c39-4a00-9aea-4decd54f6469")
 			(effects
@@ -605,7 +605,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWM_FEET" output
+		(pin "PWM_FEET" input
 			(at 215.9 142.24 180)
 			(uuid "15277307-e1ac-4705-9813-3fdd8fe79ed5")
 			(effects
@@ -615,7 +615,7 @@
 				(justify left)
 			)
 		)
-		(pin "PWM_CALVES" output
+		(pin "PWM_CALVES" input
 			(at 215.9 138.43 180)
 			(uuid "71964528-75c6-4229-a9fb-3e697d542a25")
 			(effects
@@ -625,7 +625,7 @@
 				(justify left)
 			)
 		)
-		(pin "BTN_HEATING" input
+		(pin "BTN_HEATING" output
 			(at 248.92 118.11 0)
 			(uuid "de2703c3-a831-4d13-8d0e-306cf3d6f5d8")
 			(effects
@@ -635,7 +635,7 @@
 				(justify right)
 			)
 		)
-		(pin "BTN_MANUAL" input
+		(pin "BTN_MANUAL" output
 			(at 248.92 115.57 0)
 			(uuid "78bb75db-2092-457a-8613-9f7fa9d07933")
 			(effects
