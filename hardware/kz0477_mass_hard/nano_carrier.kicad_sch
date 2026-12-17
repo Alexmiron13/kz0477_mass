@@ -3956,7 +3956,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a7038de-e284-4a35-b30c-f4de883e6189")
-		(property "Reference" "C4"
+		(property "Reference" "C12"
 			(at 142.24 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4020,7 +4020,7 @@
 		(instances
 			(project "kz0477_mass_hard"
 				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a/4db1a3e9-55ff-4500-a3bc-0c0d88c15f80"
-					(reference "C4")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -4038,7 +4038,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21d08643-0118-49f7-b306-381bc66e263a")
-		(property "Reference" "C5"
+		(property "Reference" "C11"
 			(at 132.08 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4102,7 +4102,7 @@
 		(instances
 			(project "kz0477_mass_hard"
 				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a/4db1a3e9-55ff-4500-a3bc-0c0d88c15f80"
-					(reference "C5")
+					(reference "C11")
 					(unit 1)
 				)
 			)

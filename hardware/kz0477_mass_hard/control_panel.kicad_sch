@@ -7161,7 +7161,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d5ce482-36e5-4763-ba72-77e60b3c8ec7")
-		(property "Reference" "C8"
+		(property "Reference" "C13"
 			(at 105.41 160.782 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7225,7 +7225,7 @@
 		(instances
 			(project "kz0477_mass_hard"
 				(path "/eceb06ce-7507-4dc9-93a4-287cf261a29a/0cee73c1-d4c1-4e33-aaec-4eccb50f7b1a"
-					(reference "C8")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -8575,7 +8575,7 @@
 		)
 	)
 	(group ""
-		(uuid "c2d7b1ac-6b11-4640-9514-313443357ece")
+		(uuid "6a0137c8-8861-4dac-841d-0c17f63ef9b3")
 		(members "1fbeac6c-ef88-42c7-8188-433afab569a4" "26132126-a79c-4c74-9b7d-b70ec0327bf2"
 			"34495f1f-99a2-4e87-81f1-65528e224ad6" "52d39a8d-1c2c-4632-a20b-008dc28a33ac"
 			"5d481ce7-8906-4fba-b554-b1f12b14cea3" "613e2873-57f4-4996-b123-1ad6089ab859"
