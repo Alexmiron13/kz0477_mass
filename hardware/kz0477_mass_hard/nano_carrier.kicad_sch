@@ -2829,6 +2829,26 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 76.2) (xy 173.99 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01914b22-c7ae-4567-a386-bf1005a57fff")
+	)
+	(wire
+		(pts
+			(xy 167.64 53.34) (xy 173.99 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01af7325-4893-4b96-bbbd-d844a5332103")
+	)
+	(wire
+		(pts
 			(xy 102.87 38.1) (xy 106.68 38.1)
 		)
 		(stroke
@@ -3329,26 +3349,6 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 76.2) (xy 173.99 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc6f0e3d-be8c-461d-a8dc-dc3e7bbc5da3")
-	)
-	(wire
-		(pts
-			(xy 167.64 53.34) (xy 173.99 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df77dac1-9467-4899-b297-8bc14395e67e")
-	)
-	(wire
-		(pts
 			(xy 149.86 104.14) (xy 160.02 104.14)
 		)
 		(stroke
@@ -3638,7 +3638,7 @@
 	)
 	(hierarchical_label "LEDS_COM_GND"
 		(shape output)
-		(at 167.64 76.2 180)
+		(at 167.64 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3682,7 +3682,7 @@
 	)
 	(hierarchical_label "PWM_CALVES"
 		(shape output)
-		(at 167.64 53.34 180)
+		(at 167.64 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5494,36 +5494,6 @@
 					(unit 1)
 				)
 			)
-		)
-	)
-	(group ""
-		(uuid "09e2bdd2-4bf5-453a-af82-39e15f95b007")
-		(members "08a0827c-fcc0-4ec5-89e9-a9c8b924397f" "126e017c-5cc0-439f-a12a-6fdb28967fad"
-			"19f50b06-de7f-4783-8b61-25362ae5becd" "1d3e3865-87d3-44a4-abbb-9f6bf0d7cbe7"
-			"2366c157-82b1-4151-8fc3-b6f62eee0e04" "30bf8020-4b67-42d1-855d-f651ae9d4afb"
-			"32f0bd20-cd33-41f5-bf9e-cde9aafb4430" "34d64558-42bf-42aa-a1ff-04bdbb050fe8"
-			"3734d351-4f4b-4044-a464-7198bd888633" "393e35e9-1c5a-4cac-b613-354a487002ca"
-			"3e9b1bcd-e1d7-442e-9888-815275dc5b03" "3f63bc95-b7f7-4da1-8fb2-9e5a5f94abf9"
-			"4367166f-86b1-4062-986b-c91f213a985e" "4cdc5a9c-43d9-4d77-ac3a-d737f7cef98f"
-			"4d3856a1-d0ec-4705-ac8f-692f3da255f2" "4d4bdc08-75c0-440c-92e1-90a2a2ec01ee"
-			"53537338-21aa-43ce-ae91-d2e33c60cc34" "56a940d4-8b50-43c2-b92e-6bc5abf58561"
-			"5e8e66f0-1fd8-454e-8d78-22a0ccf9cf9a" "5fb647c9-a215-4189-be63-789f46534158"
-			"683854f0-541a-4f70-92e3-a380ef30f923" "6a36645c-f467-4774-a0ce-9ab84157c759"
-			"716b5003-2bb9-4c49-b142-79883643c4e7" "71c3fc0f-7d8b-4282-aebb-88b6016db661"
-			"769f77e5-2b0b-469f-a62b-7da1bf7f4f66" "7a964ed4-7f42-404f-a9e7-ad3fb136467f"
-			"7b3598cd-e101-46f4-a68a-47c642511dd3" "7b531c3f-41ef-4e1e-88cf-3c561a24d9d1"
-			"7f217433-c763-4b4f-8c5f-56cbe72ab966" "7f753ac3-1674-4360-a1b7-75404cdbe9ba"
-			"822e42d1-4ab4-4c1e-8368-cf2f8e4ab547" "858faa62-7304-43fb-bbd5-d9a28e052128"
-			"8fc28f80-a71f-49bc-a5bc-59ae4d44a5d8" "97185ec7-1e89-4bb1-86bc-52decd363e17"
-			"9b826666-63c1-46ef-997c-70d107e0dc8b" "9c33b700-44fe-48aa-b1e6-6603b281a1e0"
-			"a69e08ca-7929-455d-a724-eef94d588561" "aae62de2-2884-46d9-99be-569fe62f0502"
-			"aaf9ecaf-a589-439d-8238-84d86911239e" "b3d9642e-18c1-4477-81d8-9d726e92e75d"
-			"baab3f30-0b54-44ce-ac51-33e3ec8c2090" "bfb7487b-5035-42b2-b9e3-0df42a3b2eed"
-			"c6421bad-d2c6-490c-a585-ad9a09dd5ad9" "c8c72f0b-eaae-46b4-a21d-65b61e17a572"
-			"d1701e80-9960-4bde-a8f7-ebc076c28eec" "d4e3f715-6c13-467e-b019-fd8cf207deb1"
-			"d54bbf3f-f16d-4f7f-980a-cca3a6431545" "d9daa31a-f12d-478a-9dbb-9a4cab416234"
-			"dc6f0e3d-be8c-461d-a8dc-dc3e7bbc5da3" "df77dac1-9467-4899-b297-8bc14395e67e"
-			"e18ccfb0-9b5e-41b7-a957-e849a29fdbc7" "f524cee6-e034-4906-8dbb-f777a870dbd5"
 		)
 	)
 )
