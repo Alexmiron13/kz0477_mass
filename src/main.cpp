@@ -47,7 +47,8 @@ void loop() {
     Serial.print(BTN_NAMES[i]);
     Serial.println(ev == BTN_EV_SHORT ? F(" SHORT") : F(" LONG"));
 
-    // Звук нажатия (для теста все кнопки — одинаковый «клик»)
-    buzzerSoundButton();
+if (!buzzerIsPlaying()) {
+  buzzerSoundButton();
+}
   }
 }
