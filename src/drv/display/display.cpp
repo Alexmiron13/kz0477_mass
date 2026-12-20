@@ -2,7 +2,7 @@
 #include "display.h"
 #include "pins.h"
 #include "seg_tables.h"
-
+#include "buzzer.h"
 // ---------- Буферы (пишутся в loop, читаются в ISR) ----------
 static volatile uint8_t g_time[2] = { SEG_TIME_BLANK, SEG_TIME_BLANK };
 static volatile uint8_t g_mode[2] = { 0x00, 0x00 };
@@ -98,6 +98,7 @@ ISR(TIMER1_COMPA_vect) {
       break;
     }
   }
+  buzzerISR(); 
 }
 
 // ---------- Init ----------

@@ -12,6 +12,19 @@
 #define BUZ_N_333  6
 #define BUZ_N_250  8
 
+// Дополнительные делители для нот "Полёта валькирий"
+#define BUZ_N_B4   4   // ~500 Гц (B4 = 494 Гц)
+#define BUZ_N_D5   3   // ~667 Гц (D5 = 587 Гц)
+#define BUZ_N_Fs5  3   // ~667 Гц (F#5 = 740 Гц, близко)
+#define BUZ_N_A5   2   // ~1000 Гц (A5 = 880 Гц, близко)
+
+// Делители для нот темы Валькирий (ISR 4 кГц)
+#define BUZ_N_B3   8   // ~250 Гц (B3 = 247 Гц)
+#define BUZ_N_D4   7   // ~286 Гц (D4 = 294 Гц)
+#define BUZ_N_Fs4  5   // ~400 Гц (F#4 = 370 Гц)
+#define BUZ_N_A4   4   // ~500 Гц (A4 = 440 Гц)
+
+
 void buzzerInit();
 void buzzerISR();               // вызывается из Timer1 ISR
 
