@@ -74,9 +74,9 @@ void setup() {
   // Мелодия
   buzzerSoundPowerOn();
 
-  // Стартовая парковка (тихо, до 5 с)
+  // Стартовая парковка (тихо, до 8 с)
   Serial.println(F("[INIT] parking on boot..."));
-  parkingStart(MOTOR_MASK_BOTH, 5000, [](bool ok) {
+  parkingStart(MOTOR_MASK_BOTH, 8000, [](bool ok) {   // было 5000
     Serial.print(F("[INIT] parking ")); Serial.println(ok ? F("OK") : F("TIMEOUT"));
   });
 }
@@ -88,8 +88,8 @@ void loop() {
   testUpdate();
 
   // Управление тестом кнопками (в боевой прошивке это делает FSM)
-  if (buttonsPoll(BTN_POWER)   == BTN_EV_SHORT) { buzzerSoundButton(); testStart(30,  2000); }
-  if (buttonsPoll(BTN_HEATING) == BTN_EV_SHORT) { buzzerSoundButton(); testStart(60,  2000); }
+  if (buttonsPoll(BTN_POWER)   == BTN_EV_SHORT) { buzzerSoundButton(); testStart(77,  2000); }
+  if (buttonsPoll(BTN_HEATING) == BTN_EV_SHORT) { buzzerSoundButton(); testStart(85,  2000); }
   if (buttonsPoll(BTN_MANUAL)  == BTN_EV_SHORT) { buzzerSoundButton(); testStart(100, 2000); }
   if (buttonsPoll(BTN_AUTO)    == BTN_EV_SHORT) { buzzerSoundButton(); Serial.println(F("[TEST] abort")); testAbort(); }
 

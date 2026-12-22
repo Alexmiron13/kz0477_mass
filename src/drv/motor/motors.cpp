@@ -8,12 +8,13 @@ void motorsInit() {
 
   uint8_t sreg = SREG;
   cli();
-  TCCR2A = _BV(COM2A1) | _BV(COM2B1) | _BV(WGM21) | _BV(WGM20);   // Fast PWM, non-inverting, mode 3
-  TCCR2B = _BV(CS21);                                              // prescaler 8 -> 7.8125 kHz
-  OCR2A  = 0;                                                       // CALVES (D11)
-  OCR2B  = 0;                                                       // FEET   (D3)
+  TCCR2A = _BV(COM2A1) | _BV(COM2B1) | _BV(WGM21) | _BV(WGM20);   // Fast PWM, mode 3
+  TCCR2B = _BV(CS20);                                              // prescaler 1 -> 62.5 kHz
+  OCR2A  = 0;
+  OCR2B  = 0;
   SREG = sreg;
-  motorsStopAll(); 
+
+  motorsStopAll();
 }
 
 void motorsSetDuty(MotorId m, uint8_t duty) {
