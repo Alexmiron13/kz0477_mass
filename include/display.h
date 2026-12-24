@@ -2,9 +2,9 @@
 #include <stdint.h>
 #include <stdbool.h>
 
-#ifdef __cplusplus
-extern "C" {
-#endif
+// #ifdef __cplusplus
+// extern "C" {
+// #endif
 
 void displayInit(void);
 
@@ -19,6 +19,6 @@ static inline void displaySetTimeNum(uint8_t n) {
   displaySetTime(n / 10, n % 10);
 }
 
-#ifdef __cplusplus
-}
-#endif
+// #ifdef __cplusplus
+// }
+// #endif

@@ -1,0 +1,281 @@
+#include "fsm.h"
+#include "pins.h"
+#include "display.h"
+#include "buzzer.h"
+#include "seg_tables.h" 
+#include "buttons.h"
+#include "motors.h"
+#include "sensors.h"
+#include "parking.h"
+#include "heat.h"
+#include "programs.h"
+#include <Arduino.h>
+
+#ifndef TIMER_MINUTE_MS
+  #ifdef TEST_FAST_TIMER
+    #define TIMER_MINUTE_MS 6000UL
+  #else
+    #define TIMER_MINUTE_MS 60000UL
+  #endif
+#endif
+
+#ifndef STALL_TIMEOUT_MS
+  #define STALL_TIMEOUT_MS 3000UL
+#endif
+
+#ifndef PARKING_TIMEOUT_MS
+  #define PARKING_TIMEOUT_MS 8000UL
+#endif
+
+static FsmState     g_state = FSM_STANDBY;
+static PatternMode  g_mode  = PM_AUTO;
+static ManualMotor  g_manual_motor = MM_CALF;
+static PatternId    g_pattern = PAT_P1;
+
+static uint16_t g_sec_left     = 900;   // 15 мин
+static uint32_t g_last_sec_ms  = 0;
+
+struct PatState { uint8_t step; uint32_t start_ms; };
+static PatState g_pat[MOTOR_COUNT];
+
+struct StallState { bool positive; uint32_t since_ms; };
+static StallState g_stall[MOTOR_COUNT];
+
+// ---------- helpers ----------
+static bool motorIsActive(MotorId m) {
+  if (g_mode == PM_AUTO) return true;
+  if (g_manual_motor == MM_CALF) return m == MOTOR_CALVES;
+  return m == MOTOR_FEET;
+}
+
+static void applyPattern() {
+  uint8_t cnt = 0;
+  const PatternStep* steps = programsGetSteps(g_pattern, &cnt);
+  if (!steps || cnt == 0) return;
+
+  uint32_t now = millis();
+  for (uint8_t i = 0; i < MOTOR_COUNT; i++) {
+    if (!motorIsActive((MotorId)i)) { motorsSetDuty((MotorId)i, 0); continue; }
+    if (now - g_pat[i].start_ms >= steps[g_pat[i].step].dur_ms) {
+      g_pat[i].step++;
+      if (g_pat[i].step >= cnt) g_pat[i].step = 0;
+      g_pat[i].start_ms = now;
+    }
+    motorsSetDuty((MotorId)i, steps[g_pat[i].step].duty_pct * 255 / 100);
+  }
+}
+
+static void resetPatterns() {
+  uint32_t now = millis();
+  for (uint8_t i = 0; i < MOTOR_COUNT; i++) {
+    g_pat[i].step = 0;
+    g_pat[i].start_ms = now;
+    g_stall[i].positive = false;
+    g_stall[i].since_ms = now;
+  }
+}
+
+static void displayUpdate() {
+  if (g_state == FSM_ERROR) {
+    displaySetTimeNum(0);
+    displaySetMode(MODE_IDX_E, MODE_IDX_r);
+    displaySetLeds(0);
+    return;
+  }
+
+  uint8_t mins;
+  if (g_state == FSM_STANDBY) {
+    mins = 15;
+  } else {
+    mins = g_sec_left / 60;
+    if (mins == 0 && g_state == FSM_RUNNING) mins = 1;   // последняя минута — показываем 01
+  }
+  displaySetTimeNum(mins);
+  displaySetMode(MODE_IDX_P, (uint8_t)(g_pattern + 1));
+
+  uint8_t mask = 0;
+  if (g_mode == PM_AUTO) {
+    mask |= LED_BIT_AUTO | LED_BIT_FOOT_CALF;
+  } else {
+    mask |= (g_manual_motor == MM_CALF) ? LED_BIT_CALF : LED_BIT_FOOT;
+  }
+  displaySetLeds(mask);
+}
+
+// ---------- transitions ----------
+static void enterRunning() {
+  g_state = FSM_RUNNING;
+  g_last_sec_ms = millis();
+  resetPatterns();
+  applyPattern();
+}
+
+static void enterParkingToPause() {
+  g_state = FSM_PARKING_TO_PAUSE;
+  heatOnPause();
+  motorsStopAll();
+  parkingStart(MOTOR_MASK_BOTH, PARKING_TIMEOUT_MS, [](bool ok) {
+    g_state = FSM_PAUSED;
+  });
+}
+
+static void enterParkingToStop() {
+  g_state = FSM_PARKING_TO_STOP;
+  heatForceOff();
+  motorsStopAll();
+  buzzerSoundStop();
+  parkingStart(MOTOR_MASK_BOTH, PARKING_TIMEOUT_MS, [](bool ok) {
+    g_state = FSM_STANDBY;
+    g_sec_left = 900;
+  });
+}
+
+static void enterStandbyFromPaused() {
+  g_state = FSM_STANDBY;
+  g_sec_left = 900;
+  buzzerSoundStop();
+  // моторы уже в парковочном положении — не паркуем повторно
+}
+
+static void enterError() {
+  g_state = FSM_ERROR;
+  motorsStopAll();
+  heatForceOff();
+  buzzerSoundError();
+}
+
+// ---------- button handlers ----------
+static void handleStandby() {
+  ButtonEvent ev;
+
+  ev = buttonsPoll(BTN_POWER);
+  if (ev == BTN_EV_SHORT) {
+    parkingAbort();
+    heatOnProgramStart();
+    buzzerSoundStart();
+    enterRunning();
+  }
+
+  if (buttonsPoll(BTN_HEATING) == BTN_EV_SHORT) {
+    buzzerSoundButton();
+    heatToggle();
+  }
+
+  if (buttonsPoll(BTN_MANUAL) == BTN_EV_SHORT) {
+    buzzerSoundButton();
+    if (g_mode == PM_AUTO) {
+      g_mode = PM_MANUAL;
+      g_manual_motor = MM_CALF;
+    } else {
+      g_manual_motor = (g_manual_motor == MM_CALF) ? MM_FOOT : MM_CALF;
+    }
+  }
+
+  if (buttonsPoll(BTN_AUTO) == BTN_EV_SHORT) {
+    buzzerSoundButton();
+    if (g_mode == PM_MANUAL) {
+      g_mode = PM_AUTO;
+    } else {
+      g_pattern = (PatternId)((g_pattern + 1) % PAT_COUNT);
+    }
+  }
+}
+
+static void handleRunning() {
+  ButtonEvent ev = buttonsPoll(BTN_POWER);
+  if (ev == BTN_EV_LONG) {
+    enterParkingToStop();
+  } else if (ev == BTN_EV_SHORT) {
+    buzzerSoundPause();
+    enterParkingToPause();
+  }
+
+  if (buttonsPoll(BTN_HEATING) == BTN_EV_SHORT) {
+    buzzerSoundButton();
+    heatToggle();
+  }
+}
+
+static void handlePaused() {
+  ButtonEvent ev = buttonsPoll(BTN_POWER);
+  if (ev == BTN_EV_LONG) {
+    enterStandbyFromPaused();
+  } else if (ev == BTN_EV_SHORT) {
+    buzzerSoundResume();
+    heatOnResume();
+    enterRunning();
+  }
+}
+
+static void handleError() {
+  if (buttonsPoll(BTN_POWER) == BTN_EV_LONG) {
+    enterParkingToStop();
+  }
+}
+
+// ---------- timer ----------
+static void updateTimer() {
+  uint32_t now = millis();
+  uint32_t elapsed = now - g_last_sec_ms;
+  if (elapsed < TIMER_MINUTE_MS) return;
+
+  uint32_t mins = elapsed / TIMER_MINUTE_MS;
+  g_last_sec_ms += mins * TIMER_MINUTE_MS;
+
+  uint32_t dec = mins * 60;
+  if (g_sec_left <= dec) {
+    g_sec_left = 0;
+    enterParkingToStop();   // TIME=00 → парковка → STANDBY + 3 писка
+  } else {
+    g_sec_left -= dec;
+  }
+}
+
+// ---------- stall ----------
+static void updateStall() {
+  uint32_t now = millis();
+  for (uint8_t i = 0; i < MOTOR_COUNT; i++) {
+    if (!motorIsActive((MotorId)i)) { g_stall[i].positive = false; continue; }
+    if (motorsGetDuty((MotorId)i) == 0) { g_stall[i].positive = false; continue; }
+
+    if (!g_stall[i].positive) {
+      g_stall[i].positive = true;
+      g_stall[i].since_ms = now;
+    }
+    if (now - g_stall[i].since_ms >= STALL_TIMEOUT_MS) {
+      SensorId sid = (i == MOTOR_FEET) ? SENS_FEET : SENS_CALVES;
+      if (sensorsLastPulseAgeMs(sid) >= STALL_TIMEOUT_MS) {
+        enterError();
+        return;
+      }
+    }
+  }
+}
+
+// ---------- public ----------
+void fsmInit() {
+  g_state = FSM_STANDBY;
+  g_sec_left = 900;
+  g_mode = PM_AUTO;
+  g_manual_motor = MM_CALF;
+  g_pattern = PAT_P1;
+}
+
+void fsmUpdate() {
+  switch (g_state) {
+    case FSM_STANDBY:           handleStandby(); break;
+    case FSM_RUNNING:           handleRunning(); break;
+    case FSM_PARKING_TO_PAUSE:  /* ждём parking */ break;
+    case FSM_PAUSED:            handlePaused();  break;
+    case FSM_PARKING_TO_STOP:   /* ждём parking */ break;
+    case FSM_ERROR:             handleError();   break;
+  }
+
+  if (g_state == FSM_RUNNING) {
+    applyPattern();
+    updateTimer();
+    updateStall();
+  }
+
+  displayUpdate();
+}
