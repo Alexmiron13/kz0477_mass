@@ -12,6 +12,7 @@ static bool     g_timer_act = false;
 static uint32_t g_timer_ms  = 0;
 static bool     g_in_pause  = false;
 static bool     g_was_on    = false;
+static bool g_program_active = false;
 
 void heatInit() {
   pinMode(PIN_HEAT_CTRL, OUTPUT);
@@ -40,7 +41,7 @@ void heatToggle() {
   if (g_in_pause) return;
   if (!g_on) {
     g_on        = true;
-    g_timer_act = true;
+    g_timer_act = !g_program_active;   // 5-мин таймер только вне программы
     g_timer_ms  = millis();
     heatApply();
   } else {
@@ -85,3 +86,6 @@ void heatOnResume() {
   if (g_was_on) { g_on = true; g_timer_act = false; heatApply(); }
   g_was_on = false;
 }
+
+void heatSetProgramActive(bool active) { g_program_active = active; }
+

@@ -13,3 +13,5 @@ void heatOnProgramStart();      // отменить 5-мин таймер (heat 
 void heatForceOff();            // стоп программы / ERROR
 void heatOnPause();             // запомнить + выключить
 void heatOnResume();            // восстановить
+
+void heatSetProgramActive(bool active);
