@@ -27,6 +27,10 @@
   #define PARKING_TIMEOUT_MS 8000UL
 #endif
 
+#ifndef PROGRAM_DURATION_MIN
+  #define PROGRAM_DURATION_MIN 30          // ← длительность программы, минут
+#endif
+
 // Fallback-определения букв «PU» для TIME-индикатора
 #ifndef TIME_CHAR_P
   #define TIME_CHAR_P 0x3D   // A,B,E,F,G
@@ -45,7 +49,7 @@ static PatternMode  g_mode  = PM_AUTO;
 static ManualMotor  g_manual_motor = MM_CALF;
 static PatternId    g_pattern = PAT_P1;
 
-static uint16_t g_sec_left         = 900;   // 15 мин
+static uint16_t g_sec_left = PROGRAM_DURATION_MIN * 60UL;
 static uint32_t g_last_sec_ms      = 0;
 static uint32_t g_pause_started_ms = 0;
 
@@ -105,7 +109,7 @@ static void displayUpdate() {
 
   // --- TIME ---
   if (g_state == FSM_STANDBY) {
-    displaySetTimeNum(15);
+    displaySetTimeNum(PROGRAM_DURATION_MIN);
   } else if (g_state == FSM_PAUSED) {
     uint32_t paused_for = millis() - g_pause_started_ms;
     bool show_time = ((paused_for / PAUSE_TOGGLE_MS) & 1) != 0;
@@ -145,7 +149,7 @@ static void onParkedForPause(bool ok) {
 static void onParkedForStop(bool ok) {
   (void)ok;
   g_state = FSM_STANDBY;
-  g_sec_left = 900;
+  g_sec_left = PROGRAM_DURATION_MIN * 60UL;
   heatSetProgramActive(false);
   heatClearPause();              // ← NEW: на всякий случай
 }
@@ -178,7 +182,7 @@ static void enterParkingToStop() {
 
 static void enterStandbyFromPaused() {
   g_state = FSM_STANDBY;
-  g_sec_left = 900;
+  g_sec_left = PROGRAM_DURATION_MIN * 60UL;
   buzzerSoundStop();
   heatSetProgramActive(false);
   heatClearPause();              // ← NEW: сбрасываем залипший g_in_pause
@@ -314,7 +318,7 @@ static void handleParkingToStop()  { drainButtons(); }
 // ---------- public ----------
 void fsmInit() {
   g_state = FSM_STANDBY;
-  g_sec_left = 900;
+  g_sec_left = PROGRAM_DURATION_MIN * 60UL;
   g_mode = PM_AUTO;
   g_manual_motor = MM_CALF;
   g_pattern = PAT_P1;
