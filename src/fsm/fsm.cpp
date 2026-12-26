@@ -2,7 +2,7 @@
 #include "pins.h"
 #include "display.h"
 #include "buzzer.h"
-#include "seg_tables.h" 
+#include "seg_tables.h"
 #include "buttons.h"
 #include "motors.h"
 #include "sensors.h"
@@ -27,13 +27,27 @@
   #define PARKING_TIMEOUT_MS 8000UL
 #endif
 
+// Fallback-определения букв «PU» для TIME-индикатора
+#ifndef TIME_CHAR_P
+  #define TIME_CHAR_P 0x3D   // A,B,E,F,G
+#endif
+#ifndef TIME_CHAR_U
+  #define TIME_CHAR_U 0xBA   // B,C,D,E,F
+#endif
+
+// Период переключения в PAUSED: «PU» <-> оставшееся время
+#ifndef PAUSE_TOGGLE_MS
+  #define PAUSE_TOGGLE_MS 2000UL
+#endif
+
 static FsmState     g_state = FSM_STANDBY;
 static PatternMode  g_mode  = PM_AUTO;
 static ManualMotor  g_manual_motor = MM_CALF;
 static PatternId    g_pattern = PAT_P1;
 
-static uint16_t g_sec_left     = 900;   // 15 мин
-static uint32_t g_last_sec_ms  = 0;
+static uint16_t g_sec_left         = 900;   // 15 мин
+static uint32_t g_last_sec_ms      = 0;
+static uint32_t g_pause_started_ms = 0;
 
 struct PatState { uint8_t step; uint32_t start_ms; };
 static PatState g_pat[MOTOR_COUNT];
@@ -44,6 +58,9 @@ static StallState g_stall[MOTOR_COUNT];
 static void drainButtons();
 static void handleParkingToPause();
 static void handleParkingToStop();
+static void onParkedForPause(bool ok);
+static void onParkedForStop(bool ok);
+
 // ---------- helpers ----------
 static bool motorIsActive(MotorId m) {
   if (g_mode == PM_AUTO) return true;
@@ -86,16 +103,29 @@ static void displayUpdate() {
     return;
   }
 
-  uint8_t mins;
+  // --- TIME ---
   if (g_state == FSM_STANDBY) {
-    mins = 15;
+    displaySetTimeNum(15);
+  } else if (g_state == FSM_PAUSED) {
+    uint32_t paused_for = millis() - g_pause_started_ms;
+    bool show_time = ((paused_for / PAUSE_TOGGLE_MS) & 1) != 0;
+    if (show_time) {
+      uint8_t mins = g_sec_left / 60;
+      if (mins == 0) mins = 1;
+      displaySetTimeNum(mins);
+    } else {
+      displaySetTimeBytes(TIME_CHAR_P, TIME_CHAR_U);   // "PU"
+    }
   } else {
-    mins = g_sec_left / 60;
-    if (mins == 0 && g_state == FSM_RUNNING) mins = 1;   // последняя минута — показываем 01
+    uint8_t mins = g_sec_left / 60;
+    if (mins == 0 && g_state == FSM_RUNNING) mins = 1;
+    displaySetTimeNum(mins);
   }
-  displaySetTimeNum(mins);
+
+  // --- MODE ---
   displaySetMode(MODE_IDX_P, (uint8_t)(g_pattern + 1));
 
+  // --- LEDs ---
   uint8_t mask = 0;
   if (g_mode == PM_AUTO) {
     mask |= LED_BIT_AUTO | LED_BIT_FOOT_CALF;
@@ -105,6 +135,21 @@ static void displayUpdate() {
   displaySetLeds(mask);
 }
 
+// ---------- parking callbacks ----------
+static void onParkedForPause(bool ok) {
+  (void)ok;
+  g_state = FSM_PAUSED;
+  g_pause_started_ms = millis();   // старт цикла «PU» <-> время
+}
+
+static void onParkedForStop(bool ok) {
+  (void)ok;
+  g_state = FSM_STANDBY;
+  g_sec_left = 900;
+  heatSetProgramActive(false);
+  heatClearPause();              // ← NEW: на всякий случай
+}
+
 // ---------- transitions ----------
 static void enterRunning() {
   g_state = FSM_RUNNING;
@@ -112,6 +157,7 @@ static void enterRunning() {
   resetPatterns();
   applyPattern();
   heatSetProgramActive(true);
+  heatClearPause();              // ← NEW: не наследуем «паузу» с прошлой сессии
 }
 
 static void enterParkingToPause() {
@@ -119,9 +165,7 @@ static void enterParkingToPause() {
   heatOnPause();
   motorsStopAll();
   heatSetProgramActive(false);
-  parkingStart(MOTOR_MASK_BOTH, PARKING_TIMEOUT_MS, [](bool ok) {
-    g_state = FSM_PAUSED;
-  });
+  parkingStart(MOTOR_MASK_BOTH, PARKING_TIMEOUT_MS, onParkedForPause);
 }
 
 static void enterParkingToStop() {
@@ -129,10 +173,7 @@ static void enterParkingToStop() {
   heatForceOff();
   motorsStopAll();
   buzzerSoundStop();
-  parkingStart(MOTOR_MASK_BOTH, PARKING_TIMEOUT_MS, [](bool ok) {
-    g_state = FSM_STANDBY;
-    g_sec_left = 900;
-  });
+  parkingStart(MOTOR_MASK_BOTH, PARKING_TIMEOUT_MS, onParkedForStop);
 }
 
 static void enterStandbyFromPaused() {
@@ -140,7 +181,7 @@ static void enterStandbyFromPaused() {
   g_sec_left = 900;
   buzzerSoundStop();
   heatSetProgramActive(false);
-  // моторы уже в парковочном положении — не паркуем повторно
+  heatClearPause();              // ← NEW: сбрасываем залипший g_in_pause
 }
 
 static void enterError() {
@@ -159,7 +200,7 @@ static void handleStandby() {
     heatOnProgramStart();
     buzzerSoundStart();
     enterRunning();
-    return;                          // <-- NEW
+    return;
   }
 
   if (buttonsPoll(BTN_HEATING) == BTN_EV_SHORT) {
@@ -191,11 +232,11 @@ static void handleRunning() {
   ButtonEvent ev = buttonsPoll(BTN_POWER);
   if (ev == BTN_EV_LONG) {
     enterParkingToStop();
-    return;                          // <-- NEW
+    return;
   } else if (ev == BTN_EV_SHORT) {
     buzzerSoundPause();
     enterParkingToPause();
-    return;                          // <-- NEW
+    return;
   }
 
   if (buttonsPoll(BTN_HEATING) == BTN_EV_SHORT) {
@@ -208,19 +249,19 @@ static void handlePaused() {
   ButtonEvent ev = buttonsPoll(BTN_POWER);
   if (ev == BTN_EV_LONG) {
     enterStandbyFromPaused();
-    return;                          // <-- NEW
+    return;
   } else if (ev == BTN_EV_SHORT) {
     buzzerSoundResume();
     heatOnResume();
     enterRunning();
-    return;                          // <-- NEW
+    return;
   }
 }
 
 static void handleError() {
   if (buttonsPoll(BTN_POWER) == BTN_EV_LONG) {
     enterParkingToStop();
-    return;                          // <-- NEW
+    return;
   }
 }
 
@@ -236,7 +277,7 @@ static void updateTimer() {
   uint32_t dec = mins * 60;
   if (g_sec_left <= dec) {
     g_sec_left = 0;
-    enterParkingToStop();   // TIME=00 → парковка → STANDBY + 3 писка
+    enterParkingToStop();
   } else {
     g_sec_left -= dec;
   }
@@ -263,6 +304,13 @@ static void updateStall() {
   }
 }
 
+// ---------- parking state handlers ----------
+static void drainButtons() {
+  for (uint8_t i = 0; i < BTN_COUNT; i++) buttonsPoll((ButtonId)i);
+}
+static void handleParkingToPause() { drainButtons(); }
+static void handleParkingToStop()  { drainButtons(); }
+
 // ---------- public ----------
 void fsmInit() {
   g_state = FSM_STANDBY;
@@ -276,22 +324,23 @@ void fsmUpdate() {
   switch (g_state) {
     case FSM_STANDBY:            handleStandby(); break;
     case FSM_RUNNING:            handleRunning(); break;
-    case FSM_PARKING_TO_PAUSE:   handleParkingToPause(); break;   // <-- NEW
+    case FSM_PARKING_TO_PAUSE:   handleParkingToPause(); break;
     case FSM_PAUSED:             handlePaused();  break;
-    case FSM_PARKING_TO_STOP:    handleParkingToStop();  break;   // <-- NEW
+    case FSM_PARKING_TO_STOP:    handleParkingToStop();  break;
     case FSM_ERROR:              handleError();   break;
   }
 
   if (g_state == FSM_RUNNING) {
-    updateStall();               // <-- ПЕРВЫМ (см. Fix 3)
-    if (g_state == FSM_RUNNING) {   // stall мог сменить состояние на ERROR
+    updateStall();
+    if (g_state == FSM_RUNNING) {
       applyPattern();
       updateTimer();
     }
   }
 
   displayUpdate();
-    // --- Debug: печать переходов состояний ---
+
+  // --- Debug: печать переходов состояний ---
   static FsmState g_last_state = FSM_STANDBY;
   if (g_state != g_last_state) {
     static const char* NAMES[] = {
@@ -308,14 +357,3 @@ void fsmUpdate() {
     g_last_state = g_state;
   }
 }
-
-
-
-// Пока парковка активна — кнопки игнорируем и сбрасываем накопленные события,
-// чтобы они не «выстрелили» после перехода в STANDBY.
-static void drainButtons() {
-  for (uint8_t i = 0; i < BTN_COUNT; i++) buttonsPoll((ButtonId)i);
-}
-
-static void handleParkingToPause() { drainButtons(); }
-static void handleParkingToStop()  { drainButtons(); }

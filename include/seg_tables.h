@@ -54,3 +54,9 @@ const uint8_t SEG_MODE_CHAR[17] = {
 #define LED_BIT_CALF       0x10  // Q4 -> L2
 #define LED_BIT_FOOT       0x20  // Q5 -> L3
 #define LED_BIT_AUTO       0x40  // Q6 -> L6
+
+// TIME-специфичные буквы (для «PU» / «PA» на TIME-индикаторе)
+// Раскладка: Q7=DP, Q6=D, Q5=F, Q4=B, Q3=E, Q2=G, Q1=C, Q0=A
+#define TIME_CHAR_P   0x3D   // A,B,E,F,G
+#define TIME_CHAR_U   0xBA   // B,C,D,E,F
+#define TIME_CHAR_A   0x3F   // A,B,C,E,F,G (если позже захотите «PA» вместо «PU»)

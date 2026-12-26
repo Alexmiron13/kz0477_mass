@@ -53,6 +53,11 @@ static inline void blankAll() {
   LED_HEAT_OFF();
 }
 
+void displaySetTimeBytes(uint8_t tens_byte, uint8_t ones_byte) {
+  g_time[0] = tens_byte;
+  g_time[1] = ones_byte;
+}
+
 // Сдвиг 8 бит MSB-first: Q7 вдвигается первым, Q0 — последним.
 static inline void shiftOut164(uint8_t val) {
   for (int8_t i = 7; i >= 0; i--) {

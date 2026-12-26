@@ -19,6 +19,8 @@ static inline void displaySetTimeNum(uint8_t n) {
   displaySetTime(n / 10, n % 10);
 }
 
+void displaySetTimeBytes(uint8_t tens_byte, uint8_t ones_byte);
+
 // #ifdef __cplusplus
 // }
 // #endif

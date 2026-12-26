@@ -87,5 +87,10 @@ void heatOnResume() {
   g_was_on = false;
 }
 
+void heatClearPause() {
+  g_in_pause = false;
+  g_was_on   = false;
+}
+
 void heatSetProgramActive(bool active) { g_program_active = active; }
 

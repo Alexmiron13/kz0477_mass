@@ -15,3 +15,7 @@ void heatOnPause();             // запомнить + выключить
 void heatOnResume();            // восстановить
 
 void heatSetProgramActive(bool active);
+
+// Сбросить флаг паузы БЕЗ восстановления состояния heat
+// (используется при выходе из PAUSED в STANDBY — heat должен быть off)
+void heatClearPause();
